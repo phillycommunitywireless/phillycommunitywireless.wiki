@@ -10,5 +10,10 @@ Resources for members and those supporting them
 
 [PCW Docs](https://docs.phillycommunitywireless.org/en/latest/) 
 
+## Public Documents
+
+[[Privacy Policy]]
+
+[[Terms of Service]]
 
 
