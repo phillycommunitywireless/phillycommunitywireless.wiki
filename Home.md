@@ -14,7 +14,7 @@ Resources for members and those supporting them
 
 [Volunteer Waiver Form]
 
-Required proof of vaccination
+Required proof of COVID-19 vaccination
 
 ## Public Documents for Network Users
 
