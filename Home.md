@@ -10,6 +10,12 @@ Resources for members and those supporting them
 
 [PCW Docs](https://docs.phillycommunitywireless.org/en/latest/) 
 
+## Volunter Onboarding Materials
+
+[Volunteer Waiver Form]
+
+Required proof of vaccination
+
 ## Public Documents for Network Users
 
 [[Privacy Policy]]
