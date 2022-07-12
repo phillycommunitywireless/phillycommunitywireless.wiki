@@ -12,7 +12,7 @@ Resources for members and those supporting them
 
 ## Volunter Onboarding Materials
 
-[Volunteer Waiver Form]
+[[Volunteer Waiver Form]]
 
 Required proof of COVID-19 vaccination
 
