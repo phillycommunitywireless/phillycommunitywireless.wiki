@@ -6,4 +6,9 @@ This wiki contains Project Documentation for the Philly Community Wireless proje
 
 Resources for members and those supporting them
 
-[PCW Docs](https://docs.phillycommunitywireless.org/en/latest/)
+[PCW FAQ](https://phillycommunitywireless.org/faq/)
+
+[PCW Docs](https://docs.phillycommunitywireless.org/en/latest/) 
+
+
+
