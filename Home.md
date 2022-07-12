@@ -1,4 +1,4 @@
-# Welcome to the phillycommunitywireless wiki!
+# Welcome to the Philly Community Wireless wiki!
 
 This wiki contains Project Documentation for the Philly Community Wireless project, as well as pages concerning policies agreed by the Steering Committee and Advisory Board members. This wiki is generally of use only to the project team. These documents are currently only available in English.
 
