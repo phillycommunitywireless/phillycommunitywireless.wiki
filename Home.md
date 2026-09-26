@@ -16,7 +16,7 @@ New to PCW, or not sure where something lives?
 
 - [Volunteer page](https://phillycommunitywireless.org/volunteer/) — what volunteering involves
 - [Volunteer Sign-Up Form](https://tally.so/r/w2ODaj)
-- [[Volunteer Waiver Form]] — shared directly during onboarding, not public
+- [[Volunteer Waiver Form]]
 - [Code of Conduct](https://phillycommunitywireless.org/code-of-conduct/) — expected of everyone in PCW spaces
 - [Resources](https://phillycommunitywireless.org/resources/) — further reading, and other community networks
 

@@ -37,8 +37,6 @@ A Netlify site exists to redirect an old URL to the canonical one:
 4. Lock the deploy so pushes don't undo it: **Deploys → latest deploy → Lock deploy**.
 5. Set the production branch back to `main`/`master` so PR previews still work. The lock holds.
 
-Our Netlify account is on the free plan: **300 build minutes per month**.
-
 Setting up previews on a new site: [Render](https://render.com/docs/preview-environments) · [Netlify](https://docs.netlify.com/site-deploys/deploy-previews/).
 
 ## See also
