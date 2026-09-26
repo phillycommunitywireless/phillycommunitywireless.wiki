@@ -18,24 +18,7 @@ The docs URL has a random suffix, so read it off the pull request. See [[Reviewi
 
 ## Netlify
 
-We also run Netlify. Its configuration is in the Netlify dashboard only — nothing in any repository, which is why it's written down here.
-
-A Netlify site exists to redirect an old URL to the canonical one:
-
-1. Create a branch containing only a `netlify.toml`, e.g. `fake-prod`.
-2. Add a catch-all redirect:
-
-   ```toml
-   [[redirects]]
-     from = "/*"
-     to = "https://docs.phillycommunitywireless.org"
-     status = 302
-     force = true
-   ```
-
-3. Set that branch as the production branch in the dashboard, then deploy.
-4. Lock the deploy so pushes don't undo it: **Deploys → latest deploy → Lock deploy**.
-5. Set the production branch back to `main`/`master` so PR previews still work. The lock holds.
+Netlify's configuration lives only in its dashboard, not in any repository. One past use: redirecting an old address to the docs site with a branch that holds only a `netlify.toml` catch-all redirect, deployed as production and then locked so later pushes don't undo it.
 
 Setting up previews on a new site: [Render](https://render.com/docs/preview-environments) · [Netlify](https://docs.netlify.com/site-deploys/deploy-previews/).
 

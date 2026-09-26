@@ -2,8 +2,6 @@
 
 This wiki contains project documentation for Philly Community Wireless, along with pages concerning policies agreed by our Advisory Board. It is generally of use only to the project team. These documents are currently only available in English.
 
-> **This wiki is public.** Anyone can read it; organization members can edit it. Never add resident names or addresses, site locations, credentials, or personal contact details. If you would not be comfortable with a stranger, a landlord, or a reporter reading it, it does not belong here.
-
 ## Start here
 
 New to PCW, or not sure where something lives?
@@ -23,7 +21,6 @@ New to PCW, or not sure where something lives?
 ## Policies
 
 - [Board of Advisors and Technical Advisory Board](https://phillycommunitywireless.org/about/people/)
-- [Code of Conduct](https://phillycommunitywireless.org/code-of-conduct/)
 - [[Privacy Policy]]
 - [[Terms of Service]]
 
@@ -42,7 +39,3 @@ New to PCW, or not sure where something lives?
 - [Air monitor](https://phillycommunitywireless.org/airmonitor/)
 - [Get connected](https://phillycommunitywireless.org/getconnected/)
 - [Support PCW](https://phillycommunitywireless.org/support/)
-
-## A note on how this wiki works
-
-Where a document has a canonical home on the website, the page here links out to it rather than copying the text. Copies drift, and a stale policy on a wiki is worse than no policy at all.
