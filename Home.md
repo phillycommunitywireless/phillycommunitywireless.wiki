@@ -26,6 +26,7 @@ New to PCW, or not sure where something lives?
 
 ## Working on our repositories
 
+- [[Docs Website and Wiki]] — what goes on the website, the docs site, or this wiki
 - [[Repo Conventions]] — licensing
 - [[Deploy Previews]] — what hosts what, and the preview URLs
 - [[Reviewing a Pull Request]] — how to review a change without building anything locally
